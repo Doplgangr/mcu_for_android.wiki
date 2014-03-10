@@ -1,6 +1,15 @@
 ### Q: How do I download the app?
 A: All packages and updates are delivered through Play Store.
 
+### Q: Holy Crap there's a bug!
+A: If the app force closes, please try to press the report button.
+If it is a design artifact, please email me (mkcyyin+MCU(at)gmail.com).
+
+### Q: When will there be an IOS version?
+A: Long answer short -- until 2046.
+Officially: Development on IOS platform involves lots of capital, including purchase of expensive Apple MacBooks, expensive Apple Developer Account, painful Apps Store approvals, etc.
+Also, the Android version is already enough work for me, :).
+
 ### Q: By logging in, is my password shared to any third party platform?
 A: This App serves as a transparent middle-man, it logs-in for you and gather all info from MCU's webpages. This is no different from logging in with a browser. Your credentials are saved on the device only.
 
